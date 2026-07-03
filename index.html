@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hello Praveen Sanpada</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, #00d4ff, transparent 30%),
+        radial-gradient(circle at bottom right, #7c3aed, transparent 35%),
+        linear-gradient(135deg, #020617, #0f172a, #1e1b4b);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 950px;
+      padding: 70px 55px;
+      border-radius: 34px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(22px);
+      box-shadow: 0 35px 90px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      background: rgba(56, 189, 248, 0.18);
+      border-radius: 50%;
+      top: -80px;
+      right: -80px;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      background: rgba(168, 85, 247, 0.2);
+      border-radius: 50%;
+      bottom: -70px;
+      left: -70px;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 24px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #bbf7d0;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: clamp(44px, 8vw, 92px);
+      line-height: 1;
+      margin-bottom: 24px;
+      background: linear-gradient(90deg, #ffffff, #bfdbfe, #67e8f9);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -3px;
+    }
+
+    .subtitle {
+      max-width: 720px;
+      margin: 0 auto 40px;
+      font-size: 21px;
+      line-height: 1.8;
+      color: #dbeafe;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 45px;
+    }
+
+    .btn {
+      padding: 16px 34px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      transition: 0.3s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #2563eb);
+      color: white;
+      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.45);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #e0f2fe;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .stat {
+      padding: 24px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .stat h3 {
+      font-size: 28px;
+      margin-bottom: 8px;
+      color: #67e8f9;
+    }
+
+    .stat p {
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    .footer {
+      margin-top: 42px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      .card {
+        padding: 45px 24px;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+
+      .subtitle {
+        font-size: 17px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="content">
+        <div class="badge">🚀 Website Live</div>
+
+        <h1>Hello<br />Praveen Sanpada</h1>
+
+        <p class="subtitle">
+          Welcome to a clean, modern and premium one-page website running successfully
+          on your AWS EC2 Apache server.
+        </p>
+
+        <div class="buttons">
+          <a href="#" class="btn btn-primary">Get Started</a>
+          <a href="#" class="btn btn-secondary">View Project</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <h3>100%</h3>
+            <p>Responsive Design</p>
+          </div>
+
+          <div class="stat">
+            <h3>EC2</h3>
+            <p>AWS Server</p>
+          </div>
+
+          <div class="stat">
+            <h3>HTML</h3>
+            <p>Static Website</p>
+          </div>
+        </div>
+
+        <div class="footer">
+          Powered by AWS EC2 • Apache HTTP Server • GitHub Ready
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
