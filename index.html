@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello Praveen Sanpada</title>
+  <title>AI/ML Engineer</title>
 
   <style>
     * {
@@ -16,10 +16,10 @@
     body {
       min-height: 100vh;
       background:
-        radial-gradient(circle at top left, #00d4ff, transparent 30%),
-        radial-gradient(circle at bottom right, #7c3aed, transparent 35%),
-        linear-gradient(135deg, #020617, #0f172a, #1e1b4b);
-      color: #fff;
+        radial-gradient(circle at top left, #00e5ff, transparent 30%),
+        radial-gradient(circle at bottom right, #8b5cf6, transparent 35%),
+        linear-gradient(135deg, #020617, #0f172a, #111827);
+      color: white;
       overflow-x: hidden;
     }
 
@@ -33,7 +33,7 @@
 
     .card {
       width: 100%;
-      max-width: 950px;
+      max-width: 980px;
       padding: 70px 55px;
       border-radius: 34px;
       background: rgba(255, 255, 255, 0.1);
@@ -45,37 +45,8 @@
       overflow: hidden;
     }
 
-    .card::before {
-      content: "";
-      position: absolute;
-      width: 220px;
-      height: 220px;
-      background: rgba(56, 189, 248, 0.18);
-      border-radius: 50%;
-      top: -80px;
-      right: -80px;
-    }
-
-    .card::after {
-      content: "";
-      position: absolute;
-      width: 180px;
-      height: 180px;
-      background: rgba(168, 85, 247, 0.2);
-      border-radius: 50%;
-      bottom: -70px;
-      left: -70px;
-    }
-
-    .content {
-      position: relative;
-      z-index: 2;
-    }
-
     .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
+      display: inline-block;
       padding: 11px 24px;
       border-radius: 999px;
       background: rgba(34, 197, 94, 0.16);
@@ -89,78 +60,47 @@
     }
 
     h1 {
-      font-size: clamp(44px, 8vw, 92px);
+      font-size: clamp(44px, 8vw, 88px);
       line-height: 1;
       margin-bottom: 24px;
-      background: linear-gradient(90deg, #ffffff, #bfdbfe, #67e8f9);
+      background: linear-gradient(90deg, #ffffff, #93c5fd, #67e8f9);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       letter-spacing: -3px;
     }
 
     .subtitle {
-      max-width: 720px;
-      margin: 0 auto 40px;
+      max-width: 760px;
+      margin: 0 auto 42px;
       font-size: 21px;
       line-height: 1.8;
       color: #dbeafe;
     }
 
-    .buttons {
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      margin-bottom: 45px;
-    }
-
-    .btn {
-      padding: 16px 34px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 800;
-      transition: 0.3s ease;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, #38bdf8, #2563eb);
-      color: white;
-      box-shadow: 0 18px 40px rgba(37, 99, 235, 0.45);
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.12);
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      color: #e0f2fe;
-    }
-
-    .btn:hover {
-      transform: translateY(-4px);
-    }
-
-    .stats {
+    .skills {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 18px;
-      margin-top: 20px;
+      margin-top: 25px;
     }
 
-    .stat {
+    .skill {
       padding: 24px;
       border-radius: 22px;
       background: rgba(255, 255, 255, 0.09);
       border: 1px solid rgba(255, 255, 255, 0.16);
     }
 
-    .stat h3 {
-      font-size: 28px;
+    .skill h3 {
+      font-size: 24px;
       margin-bottom: 8px;
       color: #67e8f9;
     }
 
-    .stat p {
+    .skill p {
       color: #cbd5e1;
       font-size: 15px;
+      line-height: 1.6;
     }
 
     .footer {
@@ -182,7 +122,7 @@
         font-size: 17px;
       }
 
-      .stats {
+      .skills {
         grid-template-columns: 1fr;
       }
     }
@@ -192,41 +132,34 @@
 <body>
   <main class="page">
     <section class="card">
-      <div class="content">
-        <div class="badge">🚀 Website Live</div>
+      <div class="badge">🚀 Portfolio Live</div>
 
-        <h1>Hello<br />Praveen Sanpada</h1>
+      <h1>Hello, I am<br />AI/ML Engineer</h1>
 
-        <p class="subtitle">
-          Welcome to a clean, modern and premium one-page website running successfully
-          on your AWS EC2 Apache server.
-        </p>
+      <p class="subtitle">
+        I build intelligent systems using Artificial Intelligence, Machine Learning,
+        Computer Vision, NLP, Generative AI and data-driven automation.
+      </p>
 
-        <div class="buttons">
-          <a href="#" class="btn btn-primary">Get Started</a>
-          <a href="#" class="btn btn-secondary">View Project</a>
+      <div class="skills">
+        <div class="skill">
+          <h3>AI</h3>
+          <p>Smart automation, intelligent agents and AI-powered applications.</p>
         </div>
 
-        <div class="stats">
-          <div class="stat">
-            <h3>100%</h3>
-            <p>Responsive Design</p>
-          </div>
-
-          <div class="stat">
-            <h3>EC2</h3>
-            <p>AWS Server</p>
-          </div>
-
-          <div class="stat">
-            <h3>HTML</h3>
-            <p>Static Website</p>
-          </div>
+        <div class="skill">
+          <h3>ML</h3>
+          <p>Predictive models, classification, recommendation and analytics systems.</p>
         </div>
 
-        <div class="footer">
-          Powered by AWS EC2 • Apache HTTP Server • GitHub Ready
+        <div class="skill">
+          <h3>GenAI</h3>
+          <p>LLM apps, RAG systems, chatbots and modern AI workflows.</p>
         </div>
+      </div>
+
+      <div class="footer">
+        AI/ML Engineer • Python • Deep Learning • Generative AI
       </div>
     </section>
   </main>
